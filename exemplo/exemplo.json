@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "name": "Lactobacillus",
+      "group": "bacteria",
+      "colonies": 240,
+      "diameter_mm": 2.1,
+      "days": 3
+    },
+    {
+      "name": "Saccharomyces",
+      "group": "yeast",
+      "colonies": 180,
+      "diameter_mm": 3.4,
+      "days": 4
+    },
+    {
+      "name": "Penicillium",
+      "group": "fungus",
+      "colonies": 45,
+      "diameter_mm": 12,
+      "days": 5
+    },
+    {
+      "name": "Bacillus",
+      "group": "bacteria",
+      "colonies": 320,
+      "diameter_mm": 1.8,
+      "days": 2
+    },
+    {
+      "name": "Aspergillus",
+      "group": "fungus",
+      "colonies": 60,
+      "diameter_mm": 9.5,
+      "days": 6
+    }
+  ]
+}
